@@ -47,8 +47,8 @@ public class Main {
         System.out.println("Задача № 9");
         int bank2 = 0;
         for (int month = 1; month < 13; month++) {
-            bank2 = bank2 + bank2 / 100;
             bank2 = bank2 + 29000;
+            bank2 = bank2 + bank2 / 100;
             System.out.println("Месяц " + month + ", сумма накоплений равна " + bank2 + " рублей");
 
         }
